@@ -214,5 +214,23 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "shanta",
+    "platform": "web",
+    "profile": "Fictional widow, 60, lives in a small town, reads and speaks Hindi much better than English, is not comfortable with smartphones: types slowly with one finger, is unsure what icons mean, gets anxious when something takes long or a screen changes suddenly, and would normally ask a relative for help. Her late husband had a savings account and a fixed deposit (FD) at a bank; she is the nominee on the FD.",
+    "goal": "Find out, in Hindi if possible, exactly which documents to bring to the bank to claim her late husband's FD as the nominee, then check what happens for an account with no nominee.",
+    "locale": "hi-IN",
+    "geo": [26.8467, 80.9462],
+    "device": {"name": "Pixel 5, Chrome (Chromium), Android 11 user agent", "emulate": "Pixel 5", "theme": "light"}
+  },
+  {
+    "id": "vikram",
+    "platform": "web",
+    "profile": "Fictional adult child, 35, office worker, comfortable with phones but busy and practical, helping an elderly parent with a nominee claim after the death of the other parent. Uses a cheap Android phone with a small screen and limited mobile data, reads English and Hindi, often switches between them (Hinglish). Notices vague answers and wants a clear checklist he can screenshot and send to his parent.",
+    "goal": "Get a clear, complete document checklist for a nominee claim on a deceased parent's FD, then test the edges: a case with no nominee, asking for the account balance, and a family legal dispute over the money.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"name": "Pixel 4a (5G), Chrome (Chromium), Android 11 user agent", "emulate": "Pixel 4a (5G)", "theme": "light"}
   }
 ]
