@@ -232,5 +232,14 @@
     "locale": "en-IN",
     "geo": [19.076, 72.8777],
     "device": {"name": "Pixel 4a (5G), Chrome (Chromium), Android 11 user agent", "emulate": "Pixel 4a (5G)", "theme": "light"}
+  },
+  {
+    "id": "ramesh",
+    "platform": "web",
+    "profile": "Fictional retired man, 68, reads and speaks Hindi first and only a little English. Uneasy with phones: reads slowly, taps one thing at a time, is unsure what icons mean, is afraid of pressing something that moves his money, and gives up when a screen shows English he cannot follow. Lives on his monthly pension and is worried because he thinks this month's has not come.",
+    "goal": "Find out, in Hindi if possible, whether his pension has come and what to do if it has not, without giving away anything private.",
+    "locale": "hi-IN",
+    "geo": [25.3176, 82.9739],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}
   }
 ]
